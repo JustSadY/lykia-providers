@@ -1,0 +1,36 @@
+{
+  "apiVersion": 1,
+  "kind": "music",
+  "id": "dev.modularmedia.sahil",
+  "name": "Sahil",
+  "author": "Lykia Music",
+  "version": "1.0.0",
+  "category": "looks",
+  "subcategory": "home",
+  "description": "Kendi kitaplığından canlı seçkiler, sanatçılar ve sıradaki parçalar. Kurulumdan sonra Kurulu sekmesinden sayfayı aç.",
+  "language": "tr",
+  "adapter": "companion-v1",
+  "permissions": {"networkHosts": []},
+  "capabilities": ["looks"],
+  "settings": [
+    {"key":"showArtists","label":"Sanatçıları göster","type":"toggle","default":true},
+    {"key":"showQueue","label":"Sıramı göster","type":"toggle","default":true},
+    {"key":"tint","label":"Sayfa rengi","type":"color","default":"#155553"}
+  ],
+  "page": {
+    "title":"Sahil",
+    "subtitle":"Bugün ne dinlemek istersin?",
+    "color":"#155553",
+    "actions":["random","search","library","queue","now"],
+    "blocks":[
+      {"source":"recent","title":"Kaldığın yerden","layout":"rail","limit":8},
+      {"source":"library","title":"Kitaplığından","layout":"grid","limit":6},
+      {"source":"frequent","title":"Sık dinlediklerin","layout":"list","limit":5},
+      {"source":"artists","title":"Sanatçıların","layout":"rail","visible":"showArtists","limit":10},
+      {"source":"liked","title":"Beğenilenler","layout":"rail","limit":8},
+      {"source":"albums","title":"Albümlerin","layout":"rail","limit":8},
+      {"source":"lists","title":"Listelerin","layout":"list","limit":5},
+      {"source":"queue","title":"Çalma sıran","layout":"list","limit":6,"visible":"showQueue","when":"active"}
+    ]
+  }
+}
