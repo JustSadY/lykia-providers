@@ -26,6 +26,6 @@ Her hizmet kendi dalında yayımlanır. Uygulama seçilen paketin özetini doğr
 
 ## Kendi modülünü geliştir
 
-[Örnek dalındaki](https://github.com/JustSadY/lykia-providers/tree/example) katalog şablonunu kendi depona kopyala. Topluluk modülleri uygulamada **Depo ekle → GitHub modülü** üzerinden önizlenebilir. Örnekte şarkı yoktur.
+[Örnek dalındaki](https://github.com/JustSadY/lykia-providers/tree/example) kitaplık sayfasını doğrudan kurabilir veya boş katalog şablonunu kendi depona kopyalayabilirsin. Topluluk modülleri uygulamada **Depo ekle → GitHub modülü** üzerinden önizlenebilir. Örnekte şarkı yoktur.
 
 [Makine tarafından okunan katalog](catalog.json) yalnızca yukarıdaki hizmet paketlerini listeler. Her paketin SHA-256 özeti, anahtarları sıralanmış, boşluksuz UTF-8 JSON üzerinden hesaplanır. Özel hizmet paketleri Lykia Music'teki yerel bağlantıları yapılandırır. Topluluk modülleri için örnek dalının biçimini kullan.
