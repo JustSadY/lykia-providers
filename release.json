@@ -1,0 +1,13 @@
+{
+  "id": "@tidal",
+  "name": "TIDAL",
+  "capabilities": [
+    "home",
+    "share",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "tidal",
+  "hash": "372fe0453fa55743a3b62f67d5f54400deb0080c963ccbd258cc39f4ddc3586a",
+  "signature": "FxNXM72Hl9DIRPmvlPfugbCJir+LU7Kwl7X5M4ug2rArvEhLeqNf/ZrBn1aQPTKJZJiOdTPO6upSXSluUFvEBg=="
+}
