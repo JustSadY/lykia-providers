@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "youtube",
+    "name": "YouTube Music",
+    "capabilities": [
+      "home",
+      "picks",
+      "search",
+      "share",
+      "accounts",
+      "sync",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://music.youtube.com/",
+    "linkTarget": "youtubeMusic",
+    "catalogMode": true,
+    "tools": {
+      "apiBase": "https://www.googleapis.com/youtube/v3",
+      "authorizeUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+      "tokenUrl": "https://oauth2.googleapis.com/token",
+      "captionsUrl": "https://youtube.googleapis.com/youtube/v3/captions",
+      "searchLimit": 10,
+      "routes": {
+        "profile": "channels",
+        "playlists": "playlists",
+        "playlistItems": "playlistItems",
+        "search": "search",
+        "videos": "videos",
+        "rating": "videos/getRating",
+        "setLike": "videos/rate"
+      },
+      "guest": {
+        "origin": "https://music.youtube.com",
+        "search": "/youtubei/v1/search",
+        "browse": "/youtubei/v1/browse",
+        "suggestions": "/youtubei/v1/music/get_search_suggestions",
+        "clientName": "WEB_REMIX",
+        "clientVersion": "1.{date}.01.00",
+        "exploreId": "FEmusic_explore",
+        "chartId": "FEmusic_charts",
+        "creditsPrefix": "MPTC",
+        "filters": {
+          "track": "EgWKAQIIAWoKEAkQBRAKEAMQBA%3D%3D",
+          "video": "EgWKAQIQAWoKEAkQBRAKEAMQBA%3D%3D",
+          "artist": "EgWKAQIgAWoKEAkQBRAKEAMQBA%3D%3D",
+          "album": "EgWKAQIYAWoKEAkQBRAKEAMQBA%3D%3D",
+          "playlist": "EgWKAQIoAWoKEAkQBRAKEAMQBA%3D%3D"
+        }
+      }
+    }
+  }
+}
