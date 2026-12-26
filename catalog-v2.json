@@ -1,0 +1,107 @@
+{
+  "version": 2,
+  "providers": [
+    {
+      "id": "youtube",
+      "name": "YouTube Music",
+      "capabilities": [
+        "home",
+        "picks",
+        "search",
+        "share",
+        "accounts",
+        "sync",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "youtube",
+      "hash": "f191965e6077ec8f4963fdea22ad070d12149d0cd0ca1ed26a4a28778109f021",
+      "signature": "fYyDSmfnnm7u0zdvo4BZgve0cg1nkSRhQ9bRzcPYoznVIpIEF0bxHgCUjenfUofvgBgzFe1BofdvSgep/9Y5DQ=="
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "capabilities": [
+        "home",
+        "picks",
+        "search",
+        "share",
+        "accounts",
+        "sync",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "spotify",
+      "hash": "7debbb02d637f64071afdab31bcb4c235c9c6c90b1f5e2b646f0391d418435c1",
+      "signature": "EwaonRgvuv5ff0pL0IXPzq3eBOqMW52luZXpQkO7mZtO+3juRI0wpXWsZ56odNHPf3N/yz9YVyY+I5u8OvxBAA=="
+    },
+    {
+      "id": "@soundcloud",
+      "name": "SoundCloud",
+      "capabilities": [
+        "home",
+        "picks",
+        "share",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "soundcloud",
+      "hash": "09b35a5fc56346089bb83aa4c39dbd03d83a1c277212a5dcf5bd6ea71d303a5e",
+      "signature": "DhJMLhGvfJgWPktBSBD/l2WSfNCl9nKoI5dNPeDjQGsiy8MLJjTkbECx8b1WaLkUHRB4yyZyjJtHT8SE2Pt5CA=="
+    },
+    {
+      "id": "@apple",
+      "name": "Apple Music",
+      "capabilities": [
+        "home",
+        "share",
+        "accounts",
+        "covers",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "apple",
+      "hash": "5a0c05643a403aeaadff3429747e3b18b65bdfbd6ed63886317aa33c2ba02a13",
+      "signature": "Ck3q5iX3/zix73Tjyl7B/aAgz/z3W74Nx9DpRuU3qVWQH6wltv/IJmIEC4NOdI8tbI+YS7BNc8Hu877pN7VDDQ=="
+    },
+    {
+      "id": "@tidal",
+      "name": "TIDAL",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "tidal",
+      "hash": "372fe0453fa55743a3b62f67d5f54400deb0080c963ccbd258cc39f4ddc3586a",
+      "signature": "FxNXM72Hl9DIRPmvlPfugbCJir+LU7Kwl7X5M4ug2rArvEhLeqNf/ZrBn1aQPTKJZJiOdTPO6upSXSluUFvEBg=="
+    },
+    {
+      "id": "@monochrome",
+      "name": "Monochrome",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "monochrome",
+      "hash": "7a228eeb14077b4adcd429243650d365941f9ded64d48b5673baaeee9a4d6336",
+      "signature": "le4Lo1JuTibHrzBfgkX6a90i55zCKIB7BN2EvDnVmFg4FAlMWOLevgKOjKuisNhuvmY9p1Abj6oO42Ra8kixDg=="
+    },
+    {
+      "id": "@jiosaavn",
+      "name": "JioSaavn",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "version": "2.0.0",
+      "branch": "jiosaavn",
+      "hash": "58df3d6a1c1e0b04bf2192361aedae22a4a0213c64b5f33bc39f639b84c8ac7c",
+      "signature": "AMpAydROpPXbk3WVpRCbhoFSj8FIvIVutUA+7sLOrizPNmqZbHcbrWxp+PWZwvZ4oUugHeZ3YKP7MIGunHS9CQ=="
+    }
+  ]
+}
