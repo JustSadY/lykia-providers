@@ -1,0 +1,14 @@
+{
+  "id": "@soundcloud",
+  "name": "SoundCloud",
+  "capabilities": [
+    "home",
+    "picks",
+    "share",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "soundcloud",
+  "hash": "09b35a5fc56346089bb83aa4c39dbd03d83a1c277212a5dcf5bd6ea71d303a5e",
+  "signature": "DhJMLhGvfJgWPktBSBD/l2WSfNCl9nKoI5dNPeDjQGsiy8MLJjTkbECx8b1WaLkUHRB4yyZyjJtHT8SE2Pt5CA=="
+}
