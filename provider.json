@@ -1,0 +1,65 @@
+{
+  "apiVersion": 1,
+  "kind": "music",
+  "id": "dev.modularmedia.aurora",
+  "version": "1.0.0",
+  "adapter": "companion-v1",
+  "author": "Lykia Music",
+  "name": "Kuzey Işıkları",
+  "category": "looks",
+  "subcategory": "player",
+  "language": "tr",
+  "description": "Plak görünümü ve renkli mini oynatıcı. Çevrimdışı çalışır.",
+  "flairs": [
+    "Yerel",
+    "Plak"
+  ],
+  "featured": true,
+  "capabilities": [
+    "looks"
+  ],
+  "permissions": {
+    "networkHosts": []
+  },
+  "look": {
+    "accent": "#51edce",
+    "mini": "#17454d",
+    "background": "#1c525f",
+    "player": "record"
+  },
+  "settings": [
+    {
+      "key": "player",
+      "label": "Oynatıcı",
+      "type": "select",
+      "default": "record",
+      "options": [
+        {
+          "value": "classic",
+          "label": "Klasik"
+        },
+        {
+          "value": "record",
+          "label": "Plak"
+        },
+        {
+          "value": "poster",
+          "label": "Poster"
+        }
+      ]
+    },
+    {
+      "key": "mini",
+      "label": "Mini oynatıcı",
+      "type": "color",
+      "default": "#17454d"
+    },
+    {
+      "key": "accent",
+      "label": "Vurgu",
+      "type": "color",
+      "default": "#51edce"
+    }
+  ],
+  "tracks": []
+}
