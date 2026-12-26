@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "@jiosaavn",
+    "name": "JioSaavn",
+    "capabilities": [
+      "home",
+      "share",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://www.jiosaavn.com/"
+  }
+}

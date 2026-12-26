@@ -1,0 +1,13 @@
+{
+  "id": "@jiosaavn",
+  "name": "JioSaavn",
+  "capabilities": [
+    "home",
+    "share",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "jiosaavn",
+  "hash": "58df3d6a1c1e0b04bf2192361aedae22a4a0213c64b5f33bc39f639b84c8ac7c",
+  "signature": "AMpAydROpPXbk3WVpRCbhoFSj8FIvIVutUA+7sLOrizPNmqZbHcbrWxp+PWZwvZ4oUugHeZ3YKP7MIGunHS9CQ=="
+}
