@@ -1,0 +1,15 @@
+{
+  "id": "@apple",
+  "name": "Apple Music",
+  "capabilities": [
+    "home",
+    "share",
+    "accounts",
+    "covers",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "apple",
+  "hash": "5a0c05643a403aeaadff3429747e3b18b65bdfbd6ed63886317aa33c2ba02a13",
+  "signature": "Ck3q5iX3/zix73Tjyl7B/aAgz/z3W74Nx9DpRuU3qVWQH6wltv/IJmIEC4NOdI8tbI+YS7BNc8Hu877pN7VDDQ=="
+}
