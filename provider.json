@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "@tidal",
+    "name": "TIDAL",
+    "capabilities": [
+      "home",
+      "share",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://tidal.com/",
+    "linkTarget": "tidal"
+  }
+}
