@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "youtube",
+    "name": "YouTube Music",
+    "capabilities": [
+      "home",
+      "picks",
+      "search",
+      "share",
+      "accounts",
+      "sync",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://music.youtube.com/",
+    "linkTarget": "youtubeMusic",
+    "catalogMode": true
+  }
+}
