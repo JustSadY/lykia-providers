@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "@monochrome",
+    "name": "Monochrome",
+    "capabilities": [
+      "home",
+      "share",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://monochrome.tf/"
+  }
+}
