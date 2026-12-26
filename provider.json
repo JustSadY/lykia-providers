@@ -1,0 +1,33 @@
+{
+  "apiVersion": 1,
+  "kind": "music",
+  "id": "dev.modularmedia.tones",
+  "name": "Gün Batımı",
+  "version": "1.0.0",
+  "description": "Yumuşak tizler ve dolgun alt frekanslar. Kurulumdan sonra Ses laboratuvarı üzerinden seç.",
+  "category": "audio_fx",
+  "subcategory": "eq",
+  "author": "Lykia Music",
+  "language": "tr",
+  "adapter": "companion-v1",
+  "capabilities": [
+    "fx"
+  ],
+  "permissions": {
+    "networkHosts": []
+  },
+  "preset": {
+    "enabled": true,
+    "preamp": -5,
+    "bands": [
+      4,
+      1,
+      0,
+      -1,
+      -2
+    ],
+    "width": 105,
+    "balance": 0,
+    "night": false
+  }
+}
