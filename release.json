@@ -1,0 +1,17 @@
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "capabilities": [
+    "home",
+    "picks",
+    "search",
+    "share",
+    "accounts",
+    "sync",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "spotify",
+  "hash": "7debbb02d637f64071afdab31bcb4c235c9c6c90b1f5e2b646f0391d418435c1",
+  "signature": "EwaonRgvuv5ff0pL0IXPzq3eBOqMW52luZXpQkO7mZtO+3juRI0wpXWsZ56odNHPf3N/yz9YVyY+I5u8OvxBAA=="
+}

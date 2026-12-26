@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "manifest": {
+    "apiVersion": 1,
+    "id": "spotify",
+    "name": "Spotify",
+    "capabilities": [
+      "home",
+      "picks",
+      "search",
+      "share",
+      "accounts",
+      "sync",
+      "import"
+    ]
+  },
+  "service": {
+    "home": "https://open.spotify.com/",
+    "linkTarget": "spotify",
+    "catalogMode": true,
+    "tools": {
+      "apiBase": "https://api.spotify.com/v1",
+      "authorizeUrl": "https://accounts.spotify.com/authorize",
+      "tokenUrl": "https://accounts.spotify.com/api/token",
+      "searchLimit": 10,
+      "routes": {
+        "profile": "me",
+        "playlists": "me/playlists",
+        "playlist": "playlists/{id}",
+        "playlistItems": "playlists/{id}/items",
+        "likes": "me/tracks",
+        "setLike": "me/library",
+        "search": "search",
+        "artistAlbums": "artists/{id}/albums",
+        "albumTracks": "albums/{id}/tracks"
+      }
+    }
+  }
+}
