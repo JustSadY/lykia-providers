@@ -1,0 +1,13 @@
+{
+  "id": "@monochrome",
+  "name": "Monochrome",
+  "capabilities": [
+    "home",
+    "share",
+    "import"
+  ],
+  "version": "2.0.0",
+  "branch": "monochrome",
+  "hash": "7a228eeb14077b4adcd429243650d365941f9ded64d48b5673baaeee9a4d6336",
+  "signature": "le4Lo1JuTibHrzBfgkX6a90i55zCKIB7BN2EvDnVmFg4FAlMWOLevgKOjKuisNhuvmY9p1Abj6oO42Ra8kixDg=="
+}
