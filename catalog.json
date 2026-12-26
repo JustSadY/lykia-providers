@@ -4,7 +4,7 @@
     {
       "id": "youtube",
       "name": "YouTube Music",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "capabilities": [
         "home",
         "picks",
@@ -15,12 +15,12 @@
         "import"
       ],
       "branch": "youtube",
-      "hash": "3dc6aa9964ff9ab9d11c8c586c42e7d31e78e9c0a328ff477f6d89871f17c0eb"
+      "hash": "61cede68de17cd06ae5bca25fc74eff1e9f0fd5d27bff55c83b52ae3b82ba842"
     },
     {
       "id": "spotify",
       "name": "Spotify",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "capabilities": [
         "home",
         "picks",
@@ -31,7 +31,7 @@
         "import"
       ],
       "branch": "spotify",
-      "hash": "c5f47d6f1bd472351f131f5339c93f6694f78a6b156529880ccc37808fde6663"
+      "hash": "527970096996fe9a7fdb018d465b7cbb24ea0b69b1c62a157d54c2755ff04607"
     },
     {
       "id": "@soundcloud",

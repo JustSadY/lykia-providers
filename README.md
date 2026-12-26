@@ -4,7 +4,7 @@ Lykia Music 0.58 ve üzeri sürümlerde **Ayarlar → Sağlayıcılar → GitHub
 
 ## Paketler
 
-Her dal tek bir sağlayıcı tanımı içerir. Uygulama seçilen paketin özetini doğrular. Tanım dosyalarında çalıştırılabilir kod, müzik dosyası veya kullanıcı anahtarı bulunmaz.
+Her hizmet kendi dalında yayımlanır. Uygulama seçilen paketin özetini doğrular. Tanım dosyalarında çalıştırılabilir kod, müzik dosyası veya kullanıcı anahtarı bulunmaz.
 
 | Sağlayıcı | Dal | Tanım |
 | --- | --- | --- |
@@ -15,6 +15,14 @@ Her dal tek bir sağlayıcı tanımı içerir. Uygulama seçilen paketin özetin
 | TIDAL | [tidal](https://github.com/JustSadY/lykia-providers/tree/tidal) | [provider.json](https://github.com/JustSadY/lykia-providers/blob/tidal/provider.json) |
 | Monochrome | [monochrome](https://github.com/JustSadY/lykia-providers/tree/monochrome) | [provider.json](https://github.com/JustSadY/lykia-providers/blob/monochrome/provider.json) |
 | JioSaavn | [jiosaavn](https://github.com/JustSadY/lykia-providers/tree/jiosaavn) | [provider.json](https://github.com/JustSadY/lykia-providers/blob/jiosaavn/provider.json) |
+
+## Ek modüller
+
+**Ayarlar → Sağlayıcılar → Depo ekle → GitHub modülü** alanında aşağıdaki bağlantılardan birini kullan. Önizlemede izinleri incele. Onay vermeden modül kurulmaz.
+
+- [Kuzey Işıkları](https://github.com/JustSadY/lykia-providers/blob/aurora/provider.json) · Plak görünümü ve renkli mini oynatıcı. Çevrimdışı çalışır.
+- [Sahil](https://github.com/JustSadY/lykia-providers/blob/sahil/provider.json) · Kendi kitaplığından canlı seçkiler, sanatçılar ve sıradaki parçalar. Kurulumdan sonra Kurulu sekmesinden sayfayı aç.
+- [Gün Batımı](https://github.com/JustSadY/lykia-providers/blob/tones/provider.json) · Yumuşak tizler ve dolgun alt frekanslar. Kurulumdan sonra Ses laboratuvarı üzerinden seç.
 
 ## Kendi modülünü geliştir
 
