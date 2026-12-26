@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "youtube",
+      "name": "YouTube Music",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "picks",
+        "search",
+        "share",
+        "accounts",
+        "sync",
+        "import"
+      ],
+      "branch": "youtube",
+      "hash": "3dc6aa9964ff9ab9d11c8c586c42e7d31e78e9c0a328ff477f6d89871f17c0eb"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "picks",
+        "search",
+        "share",
+        "accounts",
+        "sync",
+        "import"
+      ],
+      "branch": "spotify",
+      "hash": "c5f47d6f1bd472351f131f5339c93f6694f78a6b156529880ccc37808fde6663"
+    },
+    {
+      "id": "@soundcloud",
+      "name": "SoundCloud",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "picks",
+        "share",
+        "import"
+      ],
+      "branch": "soundcloud",
+      "hash": "bc58b3a9363232d34d9487d7086bc28183a904c7cbd1939fd23f08603aabf00d"
+    },
+    {
+      "id": "@apple",
+      "name": "Apple Music",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "share",
+        "accounts",
+        "covers",
+        "import"
+      ],
+      "branch": "apple",
+      "hash": "521e82f15a12baf5a965a2066d99352b690f8a16cf4e1326bc76be5152f8519a"
+    },
+    {
+      "id": "@tidal",
+      "name": "TIDAL",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "branch": "tidal",
+      "hash": "a2a2ff94aac1ea6447657b6778299e587b3c7c33e5e75eb715e9d8746e140244"
+    },
+    {
+      "id": "@monochrome",
+      "name": "Monochrome",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "branch": "monochrome",
+      "hash": "2ef222ededcb58f87933f161ae32e13d1ba55a9a61dcfff15e79720e0bee2794"
+    },
+    {
+      "id": "@jiosaavn",
+      "name": "JioSaavn",
+      "version": "1.0.0",
+      "capabilities": [
+        "home",
+        "share",
+        "import"
+      ],
+      "branch": "jiosaavn",
+      "hash": "56209033ce13d8f2f552e26172f7411e1c65ebe08a8767cb13caead65fe834e7"
+    }
+  ]
+}
